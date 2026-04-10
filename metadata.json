@@ -1,0 +1,5 @@
+{
+  "name": "Bizkaia Radio Repeaters",
+  "description": "Mapa interactivo de repetidores de radioaficionados en Bizkaia con cálculo de cobertura LOS (Line of Sight) y soporte PWA.",
+  "requestFramePermissions": ["geolocation"]
+}
